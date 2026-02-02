@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TimDev Software & Strategy | www.timdev.com</title>
+
+    <link href="https://fonts.googleapis.com/css?family=Inconsolata" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Cormorant:300,400" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #dddddd;
+            font-family: 'Cormorant', serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            line-height: 1.6;
+        }
+
+        .hero {
+            background-color: #341700;
+            color: #ccc;
+            padding: 3rem 1.5rem;
+            flex: 1;
+            display: flex;
+            align-items: center;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        h1 {
+            color: #ea6300;
+            font-family: 'Inconsolata', monospace;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            font-weight: 400;
+        }
+
+        .lead {
+            font-family: 'Cormorant', serif;
+            font-weight: 300;
+            font-size: 1.25rem;
+            line-height: 1.7;
+        }
+
+        .lead strong {
+            color: #ea6300;
+            font-weight: 400;
+        }
+
+        footer {
+            padding: 1.5rem;
+            text-align: right;
+        }
+
+        footer a {
+            color: #341700;
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+
+        footer a:hover {
+            color: #ea6300;
+        }
+
+        @media (min-width: 765px) {
+            h1 {
+                font-size: 2.6rem;
+            }
+
+            .hero {
+                padding: 4rem 2rem;
+            }
+
+            .lead {
+                font-size: 1.4rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 1.5rem;
+            }
+
+            .hero {
+                padding: 2rem 1.25rem;
+            }
+
+            .lead {
+                font-size: 1.1rem;
+            }
+
+            footer {
+                padding: 1.25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <div class="container">
+            <h1>TimDev Software &amp; Strategy</h1>
+            <p class="lead">
+                Internet software consulting and development.
+                <br>
+                Providing <strong>leadership, analysis,</strong> and <strong>implementation</strong> services to a
+                select group of clients.
+            </p>
+        </div>
+    </div>
+
+    <footer class="container">
+        <a href="mailto:wave@timdev.com">wave@timdev.com</a>
+    </footer>
+
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-124256304-1"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'UA-124256304-1');
+    </script>
+</body>
+</html>
